@@ -1,0 +1,70 @@
+.aboutus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.about-contactus-section .aboutus-txt {
+  max-width: 933px;
+}
+
+@media screen and (max-width: 634px) {
+  .aboutus .about-btns{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .aboutus .about-btns .primary-btn {
+    text-align: center;
+    /* display: block; */
+    margin-top: 20px;
+    margin-left: 0;
+  }
+  .aboutus .about-btns .primary-btn + .primary-btn{
+    margin-left: 20px;
+  }
+ 
+}
+
+@media screen and (max-width: 991px) {
+  .aboutus {
+    flex-direction: column;
+  }
+  .about-contactus-section .aboutus-txt {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1430px) {
+  .about-contactus-section .aboutus-txt {
+    max-width: 700px;
+  }
+  .aboutus .about-btns .primary-btn {
+    padding: 15px 20px;
+  }
+}
+
+/* new added for greek button issue */
+@media screen and (min-width: 1431px){
+   .aboutus{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+  }
+  .aboutus .about-btns{
+    /* width: 100%; */
+    display: flex;
+    justify-content: flex-start;
+    /* justify-content: flex-end; */
+    /* justify-content: center; */
+  }
+}
+
+@media (max-width: 590px) {
+  .aboutus-txt h3{
+    line-height: 42px;
+  }
+  
+}

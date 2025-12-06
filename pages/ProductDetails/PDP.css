@@ -1,0 +1,150 @@
+.product-details-page .product-content-carousel {
+  display: flex;
+  justify-content: space-between;
+}
+.product-details-page .product-details-content {
+  margin-left: 40px;
+  width: calc(100% - 48%);
+}
+.product-details-page .product-details-content .model-shopnow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.product-details-page .product-details-carousel {
+  width: 48%;
+}
+.product-details-page .product-details-carousel .carousel-img {
+  height: auto;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.product-details-page .product-details-carousel .carousel-img img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.product-details-page .product-details-content h3 {
+  color: #3a3a3a;
+  font-weight: 700;
+  font-size: 30px;
+  text-transform: capitalize;
+}
+.product-details-page .product-details-content .model-shopnow p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #3a3a3a;
+}
+
+.product-details-page .product-content-carousel .carousel .carousel-status,
+.product-details-page .product-content-carousel .carousel .control-dots {
+  display: none;
+}
+.product-details-page .product-content-carousel .carousel .control-next {
+  background-image: url(/assests/images/right-arrow.png) !important;
+  background-repeat: no-repeat !important;
+  top: 50%;
+  background-size: 40px !important;
+}
+.product-details-page .product-content-carousel .carousel .control-prev {
+  background-image: url(/assests/images/left-arrow.png) !important;
+  background-repeat: no-repeat !important;
+  top: 50%;
+  background-size: 40px !important;
+}
+.product-details-page
+  .product-content-carousel
+  .carousel.carousel-slider
+  .control-arrow:hover {
+  background: transparent;
+}
+.tip-text {
+  color: #dd3333;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.product-details-page .product-details-content .accordion-section {
+  border: 1px solid rgba(0, 0, 0, 0.125);
+}
+.product-details-page
+  .product-details-content
+  .accordion-section
+  .accordion-button {
+  background-color: #f1f1f1;
+  color: #00b5e2;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+  margin-bottom: 5px;
+}
+.product-details-page .product-details-content .accordion-content {
+  border: 0;
+}
+.product-details-page .product-details-content .accordion-content ul {
+  list-style: disc;
+  padding-left: 30px;
+}
+.product-details-page .product-details-content .accordion-content ul li,
+.product-details-page
+  .product-details-content
+  .accordion-content
+  .inner-content
+  p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 20px;
+  margin-bottom: 20px;
+}
+@media screen and (max-width: 575px) {
+  .product-details-page .product-details-carousel .carousel-img {
+    max-width: 240px !important;
+  }
+  .product-details-page .product-details-content .model-shopnow {
+    flex-direction: column;
+  }
+  .product-details-page .product-details-content .model-shopnow p {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .product-details-page .product-details-content .model-shopnow a {
+    text-align: center;
+    margin-left: 0 !important;
+  }
+  .product-details-page .product-details-content h3 {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .product-details-page .product-details-carousel .carousel-img {
+    max-width: 350px;
+  }
+  .product-details-page .product-content-carousel .carousel .thumb {
+    width: 50px !important;
+  }
+}
+@media screen and (max-width: 991px) {
+  .product-details-page .product-content-carousel {
+    flex-direction: column;
+  }
+  .product-details-page .product-details-carousel {
+    width: 100%;
+    text-align: center;
+  }
+  .product-details-page .product-details-content {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 40px;
+  }
+  .product-details-page .detail-page-heading {
+    text-align: center;
+  }
+  .product-details-page .product-details-content h3 {
+    text-align: center;
+  }
+  .product-details-page .product-details-content .model-shopnow {
+    justify-content: center;
+  }
+  .product-details-page .product-details-content .model-shopnow a {
+    margin-left: 25px;
+  }
+}

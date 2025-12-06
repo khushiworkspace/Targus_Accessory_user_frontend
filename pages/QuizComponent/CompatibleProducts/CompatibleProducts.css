@@ -1,0 +1,115 @@
+.compatible-product-section .hide-show-icon {
+  display: inline-block;
+  position: relative;
+  top: 2px;
+}
+.stepper-accessory-filter .inner-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.compatible-product-section .compatible-product-carousel .inner-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.compatible-product-section
+  .compatible-product-carousel
+  .slick-slide
+  + .slick-slide {
+  margin-left: 40px;
+}
+.compatible-product-section .compatible-product-carousel .slick-prev,
+.compatible-product-section .compatible-product-carousel .slick-next {
+  border: 0;
+  background-size: 50px;
+}
+.compatible-product-section .compatible-product-carousel .slick-prev {
+  margin: unset;
+  top: 50%;
+  left: -45px;
+}
+.compatible-product-section .compatible-product-carousel .slick-next {
+  margin: unset;
+  top: 50%;
+  right: -45px;
+  left: auto;
+}
+.compatible-product-section .compatible-product-carousel .slick-slide {
+  width: 31.33% !important;
+}
+.compatible-product-section .show-hide-clearbtn {
+  display: flex;
+  justify-content: center;
+}
+.compatible-product-section .show-hide-clearbtn .clear-filter {
+  margin-left: 30px;
+}
+.compatible-product-section .show-hide-clearbtn .hide-show-btn {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* new added css for pagination buttons */
+.compatible-product-section .compatible-product-carousel {
+  position: relative;
+}
+.compatible-product-section
+  .compatible-product-carousel
+  .slick-arrow.slick-prev,
+.compatible-product-section
+  .compatible-product-carousel
+  .slick-arrow.slick-next {
+  display: none !important;
+}
+.compatible-product-section .compatible-product-carousel .slick-prev {
+  position: absolute;
+  left: 45px;
+}
+.compatible-product-section .compatible-product-carousel .slick-next {
+  position: absolute;
+  right: 45px;
+}
+.compatible-product-section .compatible-product-carousel .prev-next-btn {
+  margin-top: 0;
+}
+@media screen and (max-width: 1280px){
+  .compatible-product-section .compatible-product-carousel .slick-next{
+    right: -25px;
+  }
+  .compatible-product-section .compatible-product-carousel .slick-prev{
+    left: -25px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .compatible-product-section
+    .compatible-product-carousel
+    .slick-slide
+    + .slick-slide {
+    margin-left: 0;
+  }
+}
+@media screen and (max-width: 480px) {
+  /* .compatible-product-section .show-hide-clearbtn {
+    flex-direction: column;
+  } */
+  .compatible-product-section .show-hide-clearbtn .clear-filter {
+    margin-left: 0;
+    /* margin-top: 20px; */
+    text-align: center;
+  }
+  .compatible-product-section .show-hide-clearbtn {
+    justify-content: space-between;
+  }
+}
+@media screen and (max-width: 400px) {
+  .compatible-product-section .show-hide-clearbtn .hide-show-btn,
+  .compatible-product-section .show-hide-clearbtn .clear-filter {
+    font-size: 12px;
+  }
+  .compatible-product-section .hide-show-icon {
+    top: -1px;
+  }
+}
+
+
+
+

@@ -1,0 +1,60 @@
+.stepper-accessory-filter .inner-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.stepper-accessory-filter .slick-prev {
+  left: -40px;
+  /* left: 0; */
+  top: 25px;
+  margin: unset;
+  border-radius: 0;
+}
+.stepper-accessory-filter .slick-next {
+  right: -40px;
+  /* right: 0; */
+  top: 25px;
+  border-radius: 0;
+  left: auto;
+}
+.stepper-accessory-filter .slick-prev,
+.stepper-accessory-filter .slick-next {
+  width: 35px;
+}
+@media screen and (max-width: 1200px){
+  .stepper-accessory-filter .inner-container{
+    max-width: 850px!important;
+  }
+}
+@media screen and (max-width: 991px) {
+  .stepper-accessory-filter .inner-container{
+    max-width: 750px!important;
+  }
+  .stepper-accessory-filter .slick-next {
+    right: 0px;
+  }
+  .stepper-accessory-filter .slick-prev {
+    left: 0px;
+  }
+}
+@media screen and (max-width: 540px){
+  .stepper-accessory-filter .inner-container{
+    max-width: 490px!important;
+  }
+  .stepper-accessory-filter .slick-next {
+    right: -10px;
+  }
+  .stepper-accessory-filter .slick-prev {
+    left: -10px;
+  }
+}
+@media screen and (max-width: 480px){
+  .stepper-accessory-filter .slick-next {
+    right: -10px;
+  }
+  .stepper-accessory-filter .slick-prev {
+    left: -10px;
+  }
+  .stepper-accessory-filter .inner-container{
+    max-width: 350px!important;
+  }
+}

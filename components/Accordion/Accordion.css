@@ -1,0 +1,35 @@
+.custom-accordion .accordion-button{
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    color: #fff;
+    background: #3a3a3a;
+}
+.custom-accordion.language-accordion .accordion-button{
+    font-size: 15px;
+    padding: 10px;
+    background-color: #fff;
+    /* border: 1px solid #3a3a3a; */
+    border: 1px solid #ebeef0;
+    color: #3a3a3a;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+.custom-accordion .accordion-content{
+    /* border: 1px solid #3a3a3a; */
+    border: 1px solid #ebeef0;
+    padding: 20px 10px;
+    background-color: #fff;
+}
+.custom-accordion.language-accordion .accordion-content{
+    border-bottom: 0;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+.custom-accordion .close-icon{
+    transform: rotate(-270deg);
+}
+.custom-accordion.language-accordion .close-icon{
+    transform: rotate(270deg);
+}

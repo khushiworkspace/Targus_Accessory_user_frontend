@@ -1,0 +1,34 @@
+/* @media screen and (max-width: 991px){
+    .accessories-list-page .accessories-carousel .slick-next {
+        right: 0;
+    }
+    .accessories-list-page .accessories-carousel .slick-prev {
+        left: 0;
+    }
+} */
+.accessories-list-page{
+  position: relative;
+}
+.accessories-list-page .mainHeading{
+  font-size: 27px;
+}
+.accessories-list-page .accessories-carousel .slick-arrow.slick-next {
+  display: none!important;
+}
+.accessories-list-page .accessories-carousel .slick-arrow.slick-prev {
+  display: none!important;
+}
+
+.accessories-list-page .accessories-carousel .slick-initialized .slick-slide{
+  width: auto
+}
+.accessories-list-page .accessories-carousel .slick-initialized .slick-track{
+  justify-content: flex-start!important;
+  /* width: auto!important; */
+}
+
+@media screen and (max-width:480px){
+  .accessories-list-page .mainHeading{
+    font-size: 20px;
+  }
+}

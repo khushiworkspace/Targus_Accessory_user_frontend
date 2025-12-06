@@ -1,0 +1,83 @@
+.contactus-section {
+  max-width: 950px;
+  margin: 0 auto;
+}
+.contactus-form {
+  padding: 0 30px;
+}
+.contactus-form .form-label {
+  display: block;
+  margin-bottom: 10px;
+}
+.contactus-form .form-input {
+  border: 1px solid #3a3a3a;
+  padding: 12px;
+  width: 100%;
+}
+.contactus-form .newsletter-text,
+.contactus-form .newsletter-text span {
+  color: #4e008e;
+}
+.contactus-form .form-checkbox {
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+.contactus-form .warranty-section .para-content {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 26px;
+}
+.learn-more {
+  color: #00b5e2;
+}
+.warranty-img{
+  height: auto;
+  display: inline-block;
+  width: 35px;
+}
+.warranty-img img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.alert {
+  color: red;
+}
+.captcha-reload {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  width: fit-content;
+  column-gap: 15px;
+}
+.canv {
+  font-size: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.reload_href {
+  cursor: pointer;
+  border: 1px solid transparent;
+  background-color: #4e008e;
+  color: #fff;
+  padding: 14px;
+  transition: all 0.3s ease 0s;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+.reload_href img {
+  width: 20px;
+  height: 20px;
+}
+
+.contactus-form .security-input {
+  
+  /* position: relative;
+  z-index: -1; */
+}

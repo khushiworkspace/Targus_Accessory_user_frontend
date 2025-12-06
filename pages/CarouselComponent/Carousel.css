@@ -1,0 +1,195 @@
+/* CustomArrows.css */
+.slick-prev,
+.slick-next {
+  position: absolute;
+  /* top: 50%; */
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  border-radius: 50%;
+  /* background-color: #fff; */
+  z-index: 9;
+}
+.prev-next-btn .slick-prev, .prev-next-btn .slick-next{
+  border: 2px solid #3a3a3a;
+}
+.compatible-container .slick-initialized .slick-slide {
+  /* width: 31.33%!important; */
+  padding: 0 20px;
+}
+.compatible-container.dont-know-answer .slick-initialized .slick-slide {
+  width: inherit!important;
+  /* added padding as per client requirement*/
+  padding: 0 20px;
+}
+
+.compatible-container .slick-initialized .slick-track{justify-content: flex-start;}
+.slick-prev {
+  left: -40px; /* Adjust as needed */
+  background-image: url(/assests/images/left-arrow.png) !important; /* Path to your image */
+  position: absolute;
+  bottom: -70px;
+  left: -60px;
+  top: auto;
+  right: 0;
+  margin: 0 auto;
+  background-size: 20px;
+  background-position: center;
+  /* border: 1px solid #000; */
+}
+.slick-next {
+  right: -40px; /* Adjust as needed */
+  background-image: url(/assests/images/right-arrow.png) !important; /* Path to your image */
+  background-size: 20px;
+  background-position: center;
+  /* border: 1px solid #000; */
+  right: 0;
+  top: auto;
+  bottom: -70px;
+  left: 70px;
+  margin: 0 auto;
+}
+
+.show-slick-prev{
+  background-image: url(/assests/images/custom-left-arrow.png) !important;
+}
+.show-slick-next{
+  background-image: url(/assests/images/custom-right-arrow.png) !important;
+}
+.prev-next-btn .slick-prev.disabled{
+  background-image: url(/assests/images/custom-left-gray.png) !important;
+  border: 2px solid #00000045!important;
+}
+.prev-next-btn .slick-next.disabled{
+  background-image: url(/assests/images/custom-rigth-gray.png) !important;
+  border: 2px solid #00000045!important;
+}
+
+.slick-prev:hover,
+.slick-prev:focus,
+.slick-next:hover,
+.slick-next:focus {
+  background: transparent;
+  background-size: 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.slick-slide + .slick-slide {
+  margin-left: 10px;
+}
+.slick-prev:before,
+.slick-next:before {
+  content: "";
+}
+.slick-track {
+  display: flex;
+  justify-content: flex-start;
+}
+
+
+.compatible-carousel .slick-arrow.slick-next,
+.compatible-carousel .slick-arrow.slick-prev {
+  display: none !important;
+}
+.prev-next-btn {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 50px;
+}
+.prev-next-btn .slick-next, 
+.prev-next-btn .slick-prev{
+  margin: unset;
+  position: static;
+}
+.prev-next-btn .slick-next{margin-left: 10px!important;}
+
+
+
+/*  */
+/* Show prev/next buttons only on mobile */
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-only {
+    display: inline;
+  }
+}
+
+/* Initially hide the buttons for screens larger than 768px */
+.mobile-only {
+  display: none;
+}
+
+/* Show prev/next buttons only on mobile */
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block;
+    position: relative; /* Relative positioning for the arrows */
+    margin-top: 15px; /* Add space between products and arrows */
+  }
+
+  .prev-next-btn {
+    display: flex;
+    justify-content: center; /* Center the arrows horizontally */
+    align-items: center;
+  }
+
+  .prev-next-btn button {
+    /* Optional: background color for visibility */
+    color: white;
+    border: none;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+    margin: 0 10px; /* Space between the arrows */
+  }
+
+  .prev-next-btn button.disabled {
+     /* Disabled button look */
+    cursor: not-allowed;
+  }
+}
+
+
+/* Initially hide the buttons for screens larger than 768px */
+.mobile-only {
+  display: none;
+}
+
+/* Show prev/next buttons only on mobile */
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block;
+    position: relative;
+    margin-top: 15px; /* Space between the product and arrows */
+  }
+
+  .prev-next-btn {
+    display: flex;
+    justify-content: center; /* Center the arrows horizontally */
+    align-items: center;
+  }
+
+  .prev-next-btn button {
+ /* Optional: background color for visibility */
+    color: white;
+    border: none;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+    margin: 0 10px; /* Space between arrows */
+    z-index: 1; /* Ensure buttons are clickable */
+  }
+
+  .prev-next-btn button.disabled {
+ /* Disabled button look */
+    cursor: not-allowed;
+  }
+}
+

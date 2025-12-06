@@ -1,0 +1,168 @@
+.compatible-accessory{
+  padding: 64px 0;
+  position: relative;
+}
+ .compatible-container {
+  margin-left: -20px;
+}
+.compatible-accessory .left-filter-side {
+  width: 20%;
+}
+.compatible-accessory .setFlex {
+  display: flex;
+}
+.compatible-accessory .right-productList-side {
+  width: calc(100% - 20%);
+}
+.compatible-accessory h2{
+  font-size: 25px;
+}
+
+
+@media screen and (max-width: 1024px) {
+  .compatible-accessory .setFlex {
+    flex-direction: column;
+  }
+  .compatible-accessory .left-filter-side {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .compatible-accessory .right-productList-side {
+    width: 100%;
+  }
+  .compatible-accessory .compatible-container h2 {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .compatible-accessory h2{
+    font-size: 20px;
+  }
+  .compatible-accessory .compatible-container p {
+    font-size: 18px;
+    line-height: 25px;
+  }
+}
+
+@media screen and (max-width:575px){
+  .compatible-accessory{
+    padding: 32px 0;
+  }
+}
+
+.slick-next.disabled,
+.slick-prev.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 20px; /* Space between products */
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns for smaller screens */
+  }
+}
+
+@media (max-width: 540px) {
+  .product-list {
+    grid-template-columns: 1fr; /* 1 column for very small screens */
+  }
+ .assistantcontent{
+  font-size: 14px;
+ }
+  .right-productList-side .container{
+    width: 100%;
+    padding-inline: 0px !important;
+  }
+}
+
+.product-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+
+/* Add these styles to your Product.css file */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.product-container {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pagination-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  margin-bottom: 120px; /* Add space between pagination and bottom of page */
+  position: relative; /* Makes it respect its natural position in flow */
+ 
+ 
+}
+
+.pagination-buttons button {
+  padding: 8px 16px;
+  border: 1px solid #00b5e2;
+  background-color: white;
+  color: #00b5e2;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+}
+
+.pagination-buttons button:hover:not(.disabled) {
+  background-color: #00b5e2;
+  color: white;
+}
+
+.pagination-buttons button.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.search-container {
+  margin-top: 1rem;
+  padding: 0.5rem;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #D9D9D9;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-container input:focus {
+  outline: none;
+  border-color: #00b5e2;
+}
